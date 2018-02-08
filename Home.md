@@ -1,2 +1,2 @@
 # Welcome to the BeeTrade wiki!
-BeeTrade is the game that the player trades the item, money, and so on, and gets wealth.
+BeeTradeは，アイテムの発掘，物々交換，他国との貿易を繰り返し富を築くゲームです．完成予定は2023年3月です．
