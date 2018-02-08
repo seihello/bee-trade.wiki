@@ -1,1 +1,1 @@
-### Welcome to the BeeTrade wiki!
+# Welcome to the BeeTrade wiki!
